@@ -1,6 +1,6 @@
 cask "koda-db" do
-  version "0.1.2"
-  sha256 :no_check # Updated automatically by GitHub Actions on release
+  version "0.1.3"
+  sha256 "2e53a88d6aec0ebf46836737f23afd7162d8d3bb63e000fdb52b2f917ccbcc8d"
 
   url "https://download.kodahq.cloud/db/v#{version}/koda-db-#{version}-macos.dmg"
   name "Koda DB"
