@@ -1,6 +1,6 @@
 cask "koda-api" do
-  version "0.1.5"
-  sha256 "fd115aa404411d8f4ea8e1a20c0b7e546016ad66eb2a40a27a4d3eb0ddfc9201"
+  version "0.1.6"
+  sha256 "15f0d49d35f0e50c0baee248cda78b3b44fa0a7654fa2ed3744bb9ca9d6ebd5f"
 
   url "https://download.kodahq.cloud/desktop/v#{version}/koda-api-#{version}-macos.dmg"
   name "Koda API"
