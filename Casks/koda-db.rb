@@ -1,6 +1,6 @@
 cask "koda-db" do
-  version "0.1.7"
-  sha256 "c187312388f2dbf4216ee6bfb28a1d388594f50c82e2f87d0bbc1f577eae27a1"
+  version "0.1.9"
+  sha256 "28fb18afc3cde7394f5e9dc0adb6fbf0e77afee71c3ecae96e2d8c24bd7dfea4"
 
   url "https://download.kodahq.cloud/db/v#{version}/koda-db-#{version}-macos.dmg"
   name "Koda DB"
