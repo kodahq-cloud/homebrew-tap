@@ -1,6 +1,6 @@
 cask "koda-term" do
-  version "0.1.7"
-  sha256 "97261029fa38f5595603eb70355dbe73bb597a4e1b30c3ce8cebd36fb82f1cf0"
+  version "0.1.10"
+  sha256 "41eaa7ad520b1efe4551b40bd2e7eb753754e2772c6cb421f1031ef9e6b412d4"
 
   url "https://download.kodahq.cloud/term/v#{version}/koda-term-#{version}-macos.dmg"
   name "Koda Term"
